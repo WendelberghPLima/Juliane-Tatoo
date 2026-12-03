@@ -33,6 +33,13 @@ button {
     font-family: inherit;
 }
 
+.logo img{
+  height: 70px;
+  width: auto; /* não corta, não distorce */
+  object-fit: contain;
+  display: block;
+}
+
 
 /* =========================
    VARIÁVEIS
