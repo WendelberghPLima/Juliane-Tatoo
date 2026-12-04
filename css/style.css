@@ -630,6 +630,89 @@ footer p {
     color: var(--gold);
 }
 
+.footer-links {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: var(--gold);
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   POLÍTICA DE PRIVACIDADE
+========================= */
+
+.privacy {
+    background: var(--white);
+}
+
+.privacy-container {
+    max-width: 800px;
+}
+
+.privacy .section-header {
+    margin-bottom: 40px;
+}
+
+.privacy h1 {
+    font-size: 38px;
+    line-height: 1.2;
+    color: var(--dark);
+}
+
+.privacy h1 span {
+    color: var(--gold);
+}
+
+.privacy-date {
+    color: var(--gray);
+    font-size: 13px;
+}
+
+.privacy-highlight {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    background: var(--light);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--gold);
+    border-radius: 5px;
+    padding: 22px;
+    margin-bottom: 35px;
+}
+
+.privacy-highlight i {
+    color: var(--gold);
+    font-size: 22px;
+    margin-top: 3px;
+}
+
+.privacy-highlight p {
+    color: var(--text);
+    font-size: 14px;
+    margin: 0;
+}
+
+.privacy h2 {
+    font-size: 21px;
+    color: var(--dark);
+    margin: 30px 0 10px;
+}
+
+.privacy p {
+    color: var(--gray);
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.privacy .btn {
+    margin-top: 30px;
+}
 
 /* =========================
    RESPONSIVIDADE
