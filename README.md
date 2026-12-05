@@ -1,4 +1,4 @@
-# Juliane — Estética e Remoção de Tatuagem
+# Studio Jully
 
 Landing page profissional desenvolvida para apresentar os serviços da profissional Juliane, com foco em remoção de tatuagem, remoção de micropigmentação e Peeling de Hollywood.
 
